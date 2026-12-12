@@ -8,6 +8,8 @@
 
 Extend your farm life with more foods and drinks.
 
+Part of Diversity Mods & FarmLife Series.
+
 ## Credits
 
 Item textures by [Glionox](https://glionox.itch.io/items16) and me.
