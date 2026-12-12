@@ -1,0 +1,16 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+
+def kitchenKitProject = file('../../kitchenkit/kit-26.3')
+if (kitchenKitProject.isDirectory()) {
+    includeBuild(kitchenKitProject) {
+        name = 'kitchenkit'
+    }
+}

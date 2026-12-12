@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bread",
+    "#c:crops/lettuce",
+    "#c:foods/cheese",
+    "#c:foods/cooked_beef"
+  ],
+  "result": {
+    "id": "farmlifegourmet:hamburger"
+  }
+}

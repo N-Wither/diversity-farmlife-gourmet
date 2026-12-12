@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "kitchenkit"
+    }
+  ],
+  "type": "kitchenkit:cooking",
+  "cooking_time": 200,
+  "fluids": [
+    {
+      "amount": 1000,
+      "ingredient": "minecraft:water"
+    }
+  ],
+  "ingredients": [],
+  "result": {
+    "diversitycore:tag": "c:dusts/salt"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "kitchenkit"
+    }
+  ],
+  "type": "kitchenkit:cooking",
+  "cooking_time": 200,
+  "fluids": [
+    {
+      "amount": 250,
+      "ingredient": "#c:plant_oil"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": "#c:crops/potato"
+    }
+  ],
+  "result": {
+    "id": "farmlifegourmet:fries"
+  }
+}

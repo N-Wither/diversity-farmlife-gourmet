@@ -1,0 +1,22 @@
+{
+  "itemGroup.farmlifegourmet": "农场人生：盛宴",
+  "item.farmlifegourmet.unfired_mug": "未烧制的马克杯",
+  "item.farmlifegourmet.mug": "马克杯",
+  "item.farmlifegourmet.plant_oil": "植物油",
+  "item.farmlifegourmet.animal_fat": "动物脂肪",
+  "item.farmlifegourmet.flour": "面粉",
+  "item.farmlifegourmet.cheese": "奶酪",
+  "item.farmlifegourmet.minced_beef": "碎牛肉",
+  "item.farmlifegourmet.beef_patty": "牛肉饼",
+  "item.farmlifegourmet.sunny_side_egg": "煎蛋",
+  "item.farmlifegourmet.boiled_egg": "水煮蛋",
+  "item.farmlifegourmet.fries": "炸薯条",
+  "item.farmlifegourmet.hamburger": "汉堡",
+  "item.farmlifegourmet.green_tea": "绿茶",
+  "item.farmlifegourmet.grape_juice": "葡萄汁",
+  "item.farmlifegourmet.hot_chocolate": "热巧克力",
+  "item.farmlifegourmet.plant_oil_bucket": "植物油桶",
+  "item.farmlifegourmet.grape_juice_bucket": "葡萄汁桶",
+  "fluid.farmlifegourmet.plant_oil": "植物油",
+  "fluid.farmlifegourmet.grape_juice": "葡萄汁"
+}

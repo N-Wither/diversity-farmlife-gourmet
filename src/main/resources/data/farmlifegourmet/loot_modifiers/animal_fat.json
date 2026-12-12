@@ -1,0 +1,19 @@
+{
+  "type": "neoforge:add_table",
+  "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+      {
+        "type": "minecraft:damage_source_properties"
+      },
+      {
+        "type": "minecraft:entity_properties",
+        "entity": "this",
+        "predicate": {
+          "minecraft:entity_type": "#farmlifegourmet:drops_animal_fat"
+        }
+      }
+    ]
+  },
+  "table": "farmlifegourmet:entities/animal_fat"
+}

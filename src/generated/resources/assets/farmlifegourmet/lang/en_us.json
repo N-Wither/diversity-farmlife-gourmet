@@ -1,0 +1,22 @@
+{
+  "fluid.farmlifegourmet.grape_juice": "Grape Juice",
+  "fluid.farmlifegourmet.plant_oil": "Plant Oil",
+  "item.farmlifegourmet.animal_fat": "Animal Fat",
+  "item.farmlifegourmet.beef_patty": "Beef Patty",
+  "item.farmlifegourmet.boiled_egg": "Boiled Egg",
+  "item.farmlifegourmet.cheese": "Cheese",
+  "item.farmlifegourmet.flour": "Flour",
+  "item.farmlifegourmet.fries": "Fries",
+  "item.farmlifegourmet.grape_juice": "Grape Juice",
+  "item.farmlifegourmet.grape_juice_bucket": "Grape Juice Bucket",
+  "item.farmlifegourmet.green_tea": "Green Tea",
+  "item.farmlifegourmet.hamburger": "Hamburger",
+  "item.farmlifegourmet.hot_chocolate": "Hot Chocolate",
+  "item.farmlifegourmet.minced_beef": "Minced Beef",
+  "item.farmlifegourmet.mug": "Mug",
+  "item.farmlifegourmet.plant_oil": "Plant Oil",
+  "item.farmlifegourmet.plant_oil_bucket": "Plant Oil Bucket",
+  "item.farmlifegourmet.sunny_side_egg": "Sunny Side Egg",
+  "item.farmlifegourmet.unfired_mug": "Unfired Mug",
+  "itemGroup.farmlifegourmet": "FarmLife Gourmet"
+}

@@ -1,0 +1,85 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+version = mod_version
+group = mod_group_id
+base.archivesName = mod_id
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+repositories {
+    maven {
+        url = uri(providers.gradleProperty('coreMavenRepo').getOrElse('../../diversitycore/core-26.3/repo'))
+        content { includeGroup('net.aquiferic.diversitycore') }
+    }
+    mavenLocal { content { includeGroup('net.aquiferic.diversitycore'); includeGroup('net.aquiferic.kitchenkit') } }
+}
+
+configurations {
+    runtimeClasspath.extendsFrom localRuntime
+}
+
+dependencies {
+    implementation "net.aquiferic.diversitycore:diversitycore:${diversitycore_version}"
+
+    compileOnly "net.aquiferic.kitchenkit:kitchenkit:${kitchenkit_version}"
+    if (!providers.gradleProperty('withoutKitchenKit').isPresent() && gradle.includedBuilds.any { it.name == 'kitchenkit' }) {
+        localRuntime "net.aquiferic.kitchenkit:kitchenkit:${kitchenkit_version}"
+    }
+}
+
+sourceSets.main.resources {
+    srcDir('src/generated/resources')
+    exclude('.cache/**')
+}
+
+neoForge {
+    version = neo_version
+    mods {
+        "${mod_id}" { sourceSet(sourceSets.main) }
+    }
+
+    runs {
+        client {
+            client()
+            gameDirectory = project.file('run')
+        }
+        server {
+            server()
+            gameDirectory = project.file('run/server')
+            programArgument '--nogui'
+        }
+        data {
+            clientData()
+            gameDirectory = project.file('run/data')
+            systemProperty 'farmlifegourmet.translationSources', file('src/main/translations').absolutePath
+            programArguments.addAll '--mod', mod_id, '--all', '--output',
+                file('src/generated/resources').absolutePath, '--existing', file('src/main/resources').absolutePath
+        }
+    }
+}
+
+def generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {
+    def properties = [
+        minecraft_version_range: minecraft_version_range,
+        neo_version: neo_version,
+        mod_id: mod_id,
+        mod_name: mod_name,
+        mod_license: mod_license,
+        mod_version: mod_version,
+        diversitycore_version: diversitycore_version,
+        kitchenkit_version: kitchenkit_version
+    ]
+    inputs.properties properties
+    expand properties
+    from 'src/main/templates'
+    into layout.buildDirectory.dir('generated/sources/modMetadata')
+}
+
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

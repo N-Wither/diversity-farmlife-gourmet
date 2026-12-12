@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "kitchenkit"
+    }
+  ],
+  "type": "kitchenkit:cooking",
+  "cooking_time": 200,
+  "fluids": [
+    {
+      "amount": 250,
+      "ingredient": "minecraft:water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": "#c:eggs"
+    }
+  ],
+  "result": {
+    "id": "farmlifegourmet:boiled_egg"
+  }
+}

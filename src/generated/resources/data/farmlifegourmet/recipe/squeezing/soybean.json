@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "kitchenkit"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:crops/soybean"
+      }
+    }
+  ],
+  "type": "kitchenkit:squeezing",
+  "duration": 60,
+  "fluid": {
+    "amount": 125,
+    "id": "farmlifegourmet:plant_oil"
+  },
+  "ingredient": {
+    "count": 1,
+    "ingredient": "#c:crops/soybean"
+  }
+}

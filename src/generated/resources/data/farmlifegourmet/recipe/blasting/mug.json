@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:blasting",
+  "cookingtime": 100,
+  "ingredient": "farmlifegourmet:unfired_mug",
+  "result": {
+    "id": "farmlifegourmet:mug"
+  }
+}
