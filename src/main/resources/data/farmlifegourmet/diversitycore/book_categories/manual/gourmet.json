@@ -1,0 +1,170 @@
+{
+  "id": "farmlifegourmet:gourmet",
+  "title": "@manual.farmlifegourmet.gourmet",
+  "sidebar_title": "FarmLife Gourmet",
+  "entries": [
+    {
+      "id": "farmlifegourmet:mug",
+      "title": "@manual.farmlifegourmet.mug",
+      "pages": [
+        {
+          "type": "recipe",
+          "reference": "farmlifegourmet:unfired_mug",
+          "text": "@manual.farmlifegourmet.mug.unfired_mug"
+        },
+        {
+          "type": "cooking",
+          "reference": "farmlifegourmet:smelting/mug",
+          "text": "@manual.farmlifegourmet.mug.mug",
+          "link": "farmlifegourmet:hot_drinks"
+        }
+      ]
+    },
+    {
+      "id": "farmlifegourmet:eggs",
+      "title": "@manual.farmlifegourmet.eggs",
+      "pages": [
+        {
+          "type": "cooking",
+          "reference": "farmlifegourmet:smelting/sunny_side_egg",
+          "text": "@manual.farmlifegourmet.eggs.sunny_side_egg"
+        },
+        {
+          "type": "item",
+          "reference": "farmlifegourmet:boiled_egg",
+          "elements": [
+            {"type": "recipe_view", "reference": "farmlifegourmet:cooking/boiled_egg"}
+          ],
+          "text": "@manual.farmlifegourmet.eggs.boiled_egg_info"
+        }
+      ]
+    },
+    {
+      "id": "farmlifegourmet:bacon",
+      "title": "@manual.farmlifegourmet.bacon",
+      "pages": [
+        {
+          "type": "item",
+          "reference": "farmlifegourmet:raw_bacon",
+          "elements": [
+            {"type": "recipe_view", "reference": "farmlifegourmet:cutting/raw_bacon"}
+          ],
+          "text": "@manual.farmlifegourmet.bacon.raw_bacon_info",
+          "link": "farmlifegourmet:burger"
+        },
+        {
+          "type": "cooking",
+          "reference": "farmlifegourmet:smelting/cooked_bacon",
+          "text": "@manual.farmlifegourmet.bacon.cooked_bacon"
+        }
+      ]
+    },
+    {
+      "id": "farmlifegourmet:burger",
+      "title": "@manual.farmlifegourmet.burger",
+      "pages": [
+        {
+          "type": "cooking",
+          "reference": "farmlifegourmet:smoking/beef_patty",
+          "text": "@manual.farmlifegourmet.burger.beef_patty"
+        },
+        {
+          "type": "recipe",
+          "reference": "farmlifegourmet:hamburger",
+          "text": "@manual.farmlifegourmet.burger.hamburger",
+          "link": "farmlifegourmet:cheese"
+        }
+      ]
+    },
+    {
+      "id": "farmlifegourmet:cheese",
+      "title": "@manual.farmlifegourmet.cheese",
+      "pages": [
+        {
+          "type": "item",
+          "reference": "diversitycore:salt",
+          "elements": [
+            {"type": "recipe_view", "reference": "farmlifegourmet:cooking/salt"}
+          ],
+          "text": "@manual.farmlifegourmet.cheese.salt_info"
+        },
+        {
+          "type": "item",
+          "reference": "farmlifegourmet:cheese",
+          "elements": [
+            {"type": "recipe_view", "reference": "farmlifegourmet:cooking/cheese"}
+          ],
+          "text": "@manual.farmlifegourmet.cheese.cheese_info",
+          "link": "farmlifegourmet:burger"
+        }
+      ]
+    },
+    {
+      "id": "farmlifegourmet:fries",
+      "title": "@manual.farmlifegourmet.fries",
+      "pages": [
+        {
+          "type": "item",
+          "reference": "farmlifegourmet:plant_oil_bucket",
+          "elements": [
+            {"type": "recipe_view", "reference": "farmlifegourmet:squeezing/soybean"},
+            {"type": "recipe_view", "reference": "farmlifegourmet:squeezing/tea_seeds"}
+          ],
+          "text": "@manual.farmlifegourmet.fries.plant_oil_bucket_info"
+        },
+        {
+          "type": "item",
+          "reference": "farmlifegourmet:fries",
+          "elements": [
+            {"type": "recipe_view", "reference": "farmlifegourmet:cooking/fries"}
+          ],
+          "text": "@manual.farmlifegourmet.fries.fries_info",
+          "link": "farmlifegourmet:burger"
+        }
+      ]
+    },
+    {
+      "id": "farmlifegourmet:hot_drinks",
+      "title": "@manual.farmlifegourmet.hot_drinks",
+      "pages": [
+        {
+          "type": "item",
+          "reference": "farmlifegourmet:green_tea",
+          "elements": [
+            {"type": "recipe_view", "reference": "farmlifegourmet:cooking/green_tea"}
+          ],
+          "text": "@manual.farmlifegourmet.hot_drinks.green_tea_info",
+          "link": "farmlifegourmet:mug"
+        },
+        {
+          "type": "item",
+          "reference": "farmlifegourmet:hot_chocolate",
+          "elements": [
+            {"type": "recipe_view", "reference": "farmlifegourmet:cooking/hot_chocolate"}
+          ],
+          "text": "@manual.farmlifegourmet.hot_drinks.hot_chocolate_info",
+          "link": "farmlifegourmet:mug"
+        }
+      ]
+    },
+    {
+      "id": "farmlifegourmet:juice",
+      "title": "@manual.farmlifegourmet.juice",
+      "pages": [
+        {
+          "type": "item",
+          "reference": "farmlifegourmet:grape_juice_bucket",
+          "elements": [
+            {"type": "recipe_view", "reference": "farmlifegourmet:squeezing/grape"}
+          ],
+          "text": "@manual.farmlifegourmet.juice.grape_juice_bucket_info"
+        },
+        {
+          "type": "item",
+          "reference": "farmlifegourmet:grape_juice",
+          "text": "@manual.farmlifegourmet.juice.grape_juice_info"
+        }
+      ]
+    }
+  ]
+}

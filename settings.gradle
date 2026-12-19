@@ -14,3 +14,13 @@ if (kitchenKitProject.isDirectory()) {
         name = 'kitchenkit'
     }
 }
+
+def cropsProject = file('../../farmlife-crops/fmc-26.3')
+if (new File(cropsProject, 'build.gradle').isFile() && !providers.gradleProperty('withoutCrops').isPresent()) {
+    includeBuild(cropsProject) {
+        name = 'farmlifecrops'
+        dependencySubstitution {
+            substitute module('net.aquiferic.farmlifecrops:farmlifecrops') using project(':')
+        }
+    }
+}

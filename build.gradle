@@ -22,6 +22,9 @@ configurations {
 
 dependencies {
     implementation "net.aquiferic.diversitycore:diversitycore:${diversitycore_version}"
+    if (gradle.includedBuilds.any { it.name == 'farmlifecrops' }) {
+        localRuntime 'net.aquiferic.farmlifecrops:farmlifecrops'
+    }
 
     compileOnly "net.aquiferic.kitchenkit:kitchenkit:${kitchenkit_version}"
     if (!providers.gradleProperty('withoutKitchenKit').isPresent() && gradle.includedBuilds.any { it.name == 'kitchenkit' }) {

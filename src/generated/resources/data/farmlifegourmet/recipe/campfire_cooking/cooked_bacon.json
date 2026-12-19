@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 600,
+  "ingredient": "#c:foods/raw_bacon",
+  "result": {
+    "id": "farmlifegourmet:cooked_bacon"
+  }
+}

@@ -9,7 +9,7 @@
   "cooking_time": 200,
   "fluids": [
     {
-      "amount": 250,
+      "amount": 50,
       "ingredient": "#c:plant_oil"
     }
   ],

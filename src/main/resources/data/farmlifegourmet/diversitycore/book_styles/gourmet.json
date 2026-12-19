@@ -1,0 +1,11 @@
+{
+  "background-color": "#fff0d6",
+  "color": "#57341e",
+  "heading-color": "#983b0c",
+  "border-color": "#d47424",
+  "width": 400,
+  "row-height": 20,
+  "row-gap": 3,
+  "padding": 12,
+  "line-height": 14
+}

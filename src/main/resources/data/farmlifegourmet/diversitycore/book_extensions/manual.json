@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "book": "diversitycore:manual",
+  "priority": 300,
+  "stylesheet": "farmlifegourmet:gourmet",
+  "category_files": [
+    "gourmet"
+  ]
+}

@@ -39,6 +39,16 @@ public final class ModItems {
         .tag("c:foods/cooked_beef", "c:foods/cooked_meat", "minecraft:meat")
         .displayName("Beef Patty")
         .register();
+    public static final DeferredItem<Item> RAW_BACON = create("raw_bacon")
+        .properties(p -> p.food(QS.fp(2, 0.3)))
+        .tag("c:foods/raw_pork", "c:foods/raw_meat", "c:foods/raw_bacon", "minecraft:meat")
+        .displayName("Raw Bacon")
+        .register();
+    public static final DeferredItem<Item> COOKED_BACON = create("cooked_bacon")
+        .properties(p -> p.food(QS.fp(4, 0.5)))
+        .tag("c:foods/cooked_pork", "c:foods/cooked_meat", "minecraft:meat")
+        .displayName("Cooked Bacon")
+        .register();
     public static final DeferredItem<Item> CHEESE = create("cheese")
         .displayName("Cheese")
         .tag("c:foods/cheese", "c:cheese", "c:cheeses")
@@ -62,7 +72,7 @@ public final class ModItems {
     public static final DeferredItem<Item> HAMBURGER = create("hamburger")
         .displayName("Hamburger")
         .tag("c:foods/hamburger")
-        .properties(p -> p.food(QS.fp(10, 0.7)))
+        .properties(p -> p.food(QS.fp(12, 0.7)))
         .register();
     public static final DeferredItem<Item> GREEN_TEA = create("green_tea")
         .displayName("Green Tea")
