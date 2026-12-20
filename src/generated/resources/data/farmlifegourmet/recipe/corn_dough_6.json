@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:water_bucket",
+    "#c:flours/corn",
+    "#c:flours/corn",
+    "#c:flours/corn",
+    "#c:flours/corn",
+    "#c:flours/corn",
+    "#c:flours/corn"
+  ],
+  "result": {
+    "count": 6,
+    "id": "farmlifegourmet:corn_dough"
+  }
+}

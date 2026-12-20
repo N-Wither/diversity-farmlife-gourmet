@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "kitchenkit"
+    }
+  ],
+  "type": "kitchenkit:baking",
+  "duration": 200,
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": "#c:dough"
+    }
+  ],
+  "result": {
+    "id": "minecraft:bread"
+  }
+}

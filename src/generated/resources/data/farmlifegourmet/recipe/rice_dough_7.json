@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:water_bucket",
+    "#c:flours/rice",
+    "#c:flours/rice",
+    "#c:flours/rice",
+    "#c:flours/rice",
+    "#c:flours/rice",
+    "#c:flours/rice",
+    "#c:flours/rice"
+  ],
+  "result": {
+    "count": 7,
+    "id": "farmlifegourmet:rice_dough"
+  }
+}

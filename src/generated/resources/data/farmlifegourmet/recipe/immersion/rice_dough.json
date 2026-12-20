@@ -1,0 +1,6 @@
+{
+  "type": "diversitycore:immersion",
+  "fluid": "minecraft:water",
+  "ingredient": "#c:flours/rice",
+  "result": "farmlifegourmet:rice_dough"
+}

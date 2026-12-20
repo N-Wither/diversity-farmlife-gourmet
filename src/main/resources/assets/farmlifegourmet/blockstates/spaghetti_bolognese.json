@@ -1,0 +1,12 @@
+{
+  "multipart": [
+    {"when":{"facing":"north"},"apply":{"model":"farmlifegourmet:block/plate","y":0}},
+    {"when":{"facing":"north"},"apply":{"model":"farmlifegourmet:block/served_bolognese","y":0}},
+    {"when":{"facing":"east"},"apply":{"model":"farmlifegourmet:block/plate","y":90}},
+    {"when":{"facing":"east"},"apply":{"model":"farmlifegourmet:block/served_bolognese","y":90}},
+    {"when":{"facing":"south"},"apply":{"model":"farmlifegourmet:block/plate","y":180}},
+    {"when":{"facing":"south"},"apply":{"model":"farmlifegourmet:block/served_bolognese","y":180}},
+    {"when":{"facing":"west"},"apply":{"model":"farmlifegourmet:block/plate","y":270}},
+    {"when":{"facing":"west"},"apply":{"model":"farmlifegourmet:block/served_bolognese","y":270}}
+  ]
+}

@@ -1,8 +1,12 @@
 package net.aquiferic.farmlifegourmet.registry;
 
+import static net.aquiferic.diversitycore.registry.ModRecipes.IMMERSION;
+import static net.aquiferic.kitchenkit.registry.ModRecipes.BAKING;
 import static net.aquiferic.kitchenkit.registry.ModRecipes.COOKING;
 import static net.aquiferic.kitchenkit.registry.ModRecipes.CUTTING;
 import static net.aquiferic.kitchenkit.registry.ModRecipes.FRYING;
+import static net.aquiferic.kitchenkit.registry.ModRecipes.MILLING;
+import static net.aquiferic.kitchenkit.registry.ModRecipes.BLENDING;
 import static net.aquiferic.kitchenkit.registry.ModRecipes.SQUEEZING;
 
 import net.aquiferic.diversitycore.api.registry.FluidEntry;
@@ -20,9 +24,36 @@ public final class ModRecipes {
 
     static void init() {
         var recipes = ModRegistries.RECIPES;
-        recipes.shaped("unfired_mug", ModItems.UNFIRED_MUG).pattern("CBC", " C ").define('C', "minecraft:clay_ball").define('B', "minecraft:bone_meal").count(2).register();
+        recipes.smelting("smelting/plate", "farmlifegourmet:plate").input(ModItems.UNFIRED_PLATE).register();
+
+        for (int i = 1; i < 9; i++) {
+            var dough = recipes.shapeless("dough_" + i, ModItems.DOUGH).requires("minecraft:water_bucket").count(i);
+            var cornDough = recipes.shapeless("corn_dough_" + i, ModItems.CORN_DOUGH).requires("minecraft:water_bucket").count(i);
+            var riceDough = recipes.shapeless("rice_dough_" + i, ModItems.RICE_DOUGH).requires("minecraft:water_bucket").count(i);
+            for (int j = 0; j < i; j++) {
+                dough.requires("#c:flour");
+                cornDough.requires("#c:flours/corn");
+                riceDough.requires("#c:flours/rice");
+            }
+            dough.register();
+            cornDough.register();
+            riceDough.register();
+        }
+        
+        recipes.json("immersion/dough", IMMERSION.builder()
+            .ingredient("#c:flour").fluid("minecraft:water")
+            .result(ModItems.DOUGH.getId().toString()).build());
+        recipes.json("immersion/corn_dough", IMMERSION.builder()
+            .ingredient("#c:flours/corn").fluid("minecraft:water")
+            .result(ModItems.CORN_DOUGH.getId().toString()).build());
+        recipes.json("immersion/rice_dough", IMMERSION.builder()
+            .ingredient("#c:flours/rice").fluid("minecraft:water")
+            .result(ModItems.RICE_DOUGH.getId().toString()).build());
+        recipes.shaped("unfired_mug", ModItems.UNFIRED_MUG).pattern("CBC", " C ").define('C', "minecraft:clay_ball").define('B', "minecraft:bone_meal").count(3).register();
+        recipes.shaped("unfired_plate", ModItems.UNFIRED_PLATE).pattern(" B ", "CCC").define('C', "minecraft:clay_ball").define('B', "minecraft:bone_meal").count(3).register();
         recipes.smelting("smelting/mug", ModItems.MUG).input(ModItems.UNFIRED_MUG).register();
         recipes.blasting("blasting/mug", ModItems.MUG).input(ModItems.UNFIRED_MUG).register();
+        recipes.blasting("blasting/plate", ModBlocks.PLATE_ITEM).input(ModItems.UNFIRED_PLATE).register();
         recipes.shapeless("hamburger", ModItems.HAMBURGER).requires("minecraft:bread").requires("#c:crops/lettuce").requires("#c:foods/cheese").requires("#c:foods/cooked_beef").register();
         recipes.smelting("smelting/sunny_side_egg", ModItems.SUNNY_SIDE_EGG).input(EGGS).experience(0.1f).cookingCategory(CookingBookCategory.FOOD).register();
         recipes.smoking("smoking/sunny_side_egg", ModItems.SUNNY_SIDE_EGG).input(EGGS).experience(0.1f).register();
@@ -43,10 +74,12 @@ public final class ModRecipes {
         private static void register() {
             var recipes = ModRegistries.RECIPES;
             var milk = NeoForgeMod.MILK.getId().toString();
+            var water = "minecraft:water";
             var mug = ModItems.MUG.getId().toString();
 
             cutting("minced_beef", "minecraft:beef", "#c:tools/knife", ModItems.MINCED_BEEF, 2);
             cutting("raw_bacon", "minecraft:porkchop", "#c:tools/knife", ModItems.RAW_BACON, 2);
+            cutting("raw_noodle", "#c:dough", "#c:tools/knife", ModItems.RAW_NOODLE, 2);
 
             recipes.json("frying/sunny_side_egg", FRYING.builder()
                 .condition(condition -> condition.modLoaded(KITCHENKIT))
@@ -101,10 +134,53 @@ public final class ModRecipes {
                 .result(ModItems.HOT_CHOCOLATE.getId().toString())
                 .cookingTime(200)
                 .build());
+            recipes.json("cooking/spaghetti_bolognese", COOKING.builder()
+                .condition(condition -> condition.modLoaded(KITCHENKIT))
+                .fluid(water, 250)
+                .ingredient("#c:pasta")
+                .ingredient("#c:foods/raw_meat")
+                .ingredient("#c:crops/tomato")
+                .ingredient("#c:crops/onion")
+                .container("farmlifegourmet:plate")
+                .result(ModItems.SPAGHETTI_BOLOGNESE.getId().toString())
+                .cookingTime(200)
+                .build());
+
+            recipes.json("blending/minced_beef", BLENDING.builder()
+                .condition(condition -> condition.modLoaded(KITCHENKIT))
+                .ingredient("minecraft:beef")
+                .result(ModItems.MINCED_BEEF.getId().toString(), 2)
+                .duration(60).build());
+
+            recipes.json("milling/flour", MILLING.builder()
+                .condition(condition -> condition.modLoaded(KITCHENKIT))
+                .ingredient("minecraft:wheat")
+                .result(ModItems.FLOUR.getId().toString()).build());
+            recipes.json("milling/corn_flour", MILLING.builder()
+                .condition(condition -> condition.modLoaded(KITCHENKIT).hasTag("c:crops/corn"))
+                .ingredient("#c:crops/corn")
+                .result(ModItems.CORN_FLOUR.getId().toString()).build());
+            recipes.json("milling/rice_flour", MILLING.builder()
+                .condition(condition -> condition.modLoaded(KITCHENKIT).hasTag("c:crops/rice"))
+                .ingredient("#c:crops/rice")
+                .result(ModItems.RICE_FLOUR.getId().toString()).build());
 
             squeezing("soybean", "c:crops/soybean", ModFluids.PLANT_OIL, 125);
             squeezing("grape", "c:crops/grape", ModFluids.GRAPE_JUICE, 250);
             squeezing("tea_seeds", "c:seeds/tea", ModFluids.PLANT_OIL, 250);
+
+            recipes.json("baking/spaghetti", BAKING.builder()
+                .condition(condition -> condition.modLoaded(KITCHENKIT))
+                .ingredient(ModItems.RAW_NOODLE.getId().toString())
+                .result(ModItems.SPAGHETTI.getId().toString())
+                .duration(200).build());
+            recipes.json("baking/bread", BAKING.builder()
+                .condition(condition -> condition.modLoaded(KITCHENKIT))
+                .ingredient("#c:dough")
+                .result("minecraft:bread")
+                .duration(200)
+                .build()
+            );
         }
 
         private static void squeezing(String name, String ingredientTag, FluidEntry fluid, int amount) {

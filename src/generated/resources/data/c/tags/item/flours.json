@@ -1,5 +1,7 @@
 {
   "values": [
-    "farmlifegourmet:flour"
+    "farmlifegourmet:flour",
+    "farmlifegourmet:corn_flour",
+    "farmlifegourmet:rice_flour"
   ]
 }

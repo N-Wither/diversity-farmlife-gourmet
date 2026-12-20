@@ -1,0 +1,35 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "farmlifegourmet:block/served_bolognese"
+	},
+	"elements": [
+		{
+			"name": "Spaghetti",
+			"from": [4, 1, 4.5],
+			"to": [12, 3, 11.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 1, 8]},
+			"faces": {
+				"north": {"uv": [0, 5, 8, 7], "texture": "#0"},
+				"east": {"uv": [9, 5, 16, 7], "texture": "#0"},
+				"south": {"uv": [8, 5, 16, 7], "texture": "#0"},
+				"west": {"uv": [0, 5, 7, 7], "texture": "#0"},
+				"up": {"uv": [1, 0, 9, 7], "texture": "#0"}
+			}
+		},
+		{
+			"name": "Bolognese",
+			"from": [5.5, 3, 6],
+			"to": [10.5, 4, 10],
+			"rotation": {"angle": 22.5, "axis": "y", "origin": [8, 3, 8]},
+			"faces": {
+				"north": {"uv": [0, 14, 5, 15], "texture": "#0"},
+				"east": {"uv": [12, 14, 16, 15], "texture": "#0"},
+				"south": {"uv": [11, 14, 16, 15], "texture": "#0"},
+				"west": {"uv": [0, 14, 4, 15], "texture": "#0"},
+				"up": {"uv": [5, 8, 10, 12], "texture": "#0"}
+			}
+		}
+	]
+}

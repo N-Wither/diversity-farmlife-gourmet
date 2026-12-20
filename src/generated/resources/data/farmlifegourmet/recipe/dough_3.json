@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:water_bucket",
+    "#c:flour",
+    "#c:flour",
+    "#c:flour"
+  ],
+  "result": {
+    "count": 3,
+    "id": "farmlifegourmet:dough"
+  }
+}

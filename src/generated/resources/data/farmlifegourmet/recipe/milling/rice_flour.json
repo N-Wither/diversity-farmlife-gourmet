@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "kitchenkit"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:crops/rice"
+      }
+    }
+  ],
+  "type": "kitchenkit:milling",
+  "ingredient": {
+    "count": 1,
+    "ingredient": "#c:crops/rice"
+  },
+  "result": {
+    "id": "farmlifegourmet:rice_flour"
+  }
+}

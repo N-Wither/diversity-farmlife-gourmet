@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "kitchenkit"
+    }
+  ],
+  "type": "kitchenkit:milling",
+  "ingredient": {
+    "count": 1,
+    "ingredient": "minecraft:wheat"
+  },
+  "result": {
+    "id": "farmlifegourmet:flour"
+  }
+}

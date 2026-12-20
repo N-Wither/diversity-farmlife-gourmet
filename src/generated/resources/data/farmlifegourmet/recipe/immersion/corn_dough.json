@@ -1,0 +1,6 @@
+{
+  "type": "diversitycore:immersion",
+  "fluid": "minecraft:water",
+  "ingredient": "#c:flours/corn",
+  "result": "farmlifegourmet:corn_dough"
+}

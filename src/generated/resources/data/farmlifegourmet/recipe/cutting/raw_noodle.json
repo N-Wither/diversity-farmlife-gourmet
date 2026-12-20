@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "kitchenkit"
+    }
+  ],
+  "type": "kitchenkit:cutting",
+  "ingredient": "#c:dough",
+  "result": {
+    "count": 2,
+    "id": "farmlifegourmet:raw_noodle"
+  },
+  "tool": "#c:tools/knife"
+}

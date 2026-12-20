@@ -1,0 +1,12 @@
+{
+  "multipart": [
+    {"when":{"facing":"north"},"apply":{"model":"farmlifegourmet:block/mug","y":0}},
+    {"when":{"facing":"north"},"apply":{"model":"farmlifegourmet:block/mug_hot_chocolate","y":0}},
+    {"when":{"facing":"east"},"apply":{"model":"farmlifegourmet:block/mug","y":90}},
+    {"when":{"facing":"east"},"apply":{"model":"farmlifegourmet:block/mug_hot_chocolate","y":90}},
+    {"when":{"facing":"south"},"apply":{"model":"farmlifegourmet:block/mug","y":180}},
+    {"when":{"facing":"south"},"apply":{"model":"farmlifegourmet:block/mug_hot_chocolate","y":180}},
+    {"when":{"facing":"west"},"apply":{"model":"farmlifegourmet:block/mug","y":270}},
+    {"when":{"facing":"west"},"apply":{"model":"farmlifegourmet:block/mug_hot_chocolate","y":270}}
+  ]
+}

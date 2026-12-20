@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "kitchenkit"
+    }
+  ],
+  "type": "kitchenkit:cooking",
+  "container": "farmlifegourmet:plate",
+  "cooking_time": 200,
+  "fluids": [
+    {
+      "amount": 250,
+      "ingredient": "minecraft:water"
+    }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": "#c:pasta"
+    },
+    {
+      "count": 1,
+      "ingredient": "#c:foods/raw_meat"
+    },
+    {
+      "count": 1,
+      "ingredient": "#c:crops/tomato"
+    },
+    {
+      "count": 1,
+      "ingredient": "#c:crops/onion"
+    }
+  ],
+  "result": {
+    "id": "farmlifegourmet:spaghetti_bolognese"
+  }
+}

@@ -1,0 +1,81 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:block/block",
+	"textures": {
+		"0": "farmlifegourmet:block/plate",
+		"particle": "farmlifegourmet:block/plate"
+	},
+	"elements": [
+		{
+			"name": "base",
+			"from": [3, 0, 3],
+			"to": [13, 1, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [3, 0, 3]},
+			"faces": {
+				"north": {"uv": [3, 3, 13, 4], "texture": "#0"},
+				"east": {"uv": [3, 3, 13, 4], "texture": "#0"},
+				"south": {"uv": [3, 3, 13, 4], "texture": "#0"},
+				"west": {"uv": [3, 3, 13, 4], "texture": "#0"},
+				"up": {"uv": [3, 3, 13, 13], "texture": "#0"},
+				"down": {"uv": [3, 3, 13, 13], "texture": "#0"}
+			}
+		},
+		{
+			"name": "edge_1",
+			"from": [1, 1, 1],
+			"to": [3, 2, 15],
+			"rotation": {"angle": 0, "axis": "y", "origin": [1, 1, 1]},
+			"faces": {
+				"north": {"uv": [2, 1, 4, 2], "texture": "#0"},
+				"east": {"uv": [2, 1, 3, 15], "rotation": 90, "texture": "#0"},
+				"south": {"uv": [1, 1, 3, 2], "texture": "#0"},
+				"west": {"uv": [1, 1, 2, 15], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [1, 1, 3, 15], "texture": "#0"},
+				"down": {"uv": [2, 1, 4, 15], "texture": "#0"}
+			}
+		},
+		{
+			"name": "edge_2",
+			"from": [3, 1, 1],
+			"to": [15, 2, 3],
+			"rotation": {"angle": 0, "axis": "y", "origin": [3, 1, 1]},
+			"faces": {
+				"north": {"uv": [3, 1, 15, 2], "texture": "#0"},
+				"east": {"uv": [13, 1, 15, 2], "texture": "#0"},
+				"south": {"uv": [3, 2, 15, 3], "texture": "#0"},
+				"west": {"uv": [0, 1, 2, 2], "texture": "#missing"},
+				"up": {"uv": [3, 1, 15, 3], "texture": "#0"},
+				"down": {"uv": [3, 2, 15, 4], "texture": "#0"}
+			}
+		},
+		{
+			"name": "edge_3",
+			"from": [13, 1, 3],
+			"to": [15, 2, 15],
+			"rotation": {"angle": 0, "axis": "y", "origin": [13, 1, 3]},
+			"faces": {
+				"north": {"uv": [0, 1, 2, 2], "texture": "#missing"},
+				"east": {"uv": [14, 3, 15, 15], "rotation": 90, "texture": "#0"},
+				"south": {"uv": [13, 3, 15, 4], "texture": "#0"},
+				"west": {"uv": [13, 3, 14, 15], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [13, 3, 15, 15], "texture": "#0"},
+				"down": {"uv": [12, 3, 14, 15], "texture": "#0"}
+			}
+		},
+		{
+			"name": "edge_4",
+			"from": [3, 1, 13],
+			"to": [13, 2, 15],
+			"rotation": {"angle": 0, "axis": "y", "origin": [3, 1, 13]},
+			"faces": {
+				"north": {"uv": [3, 13, 13, 14], "texture": "#0"},
+				"east": {"uv": [13, 1, 15, 2], "texture": "#missing"},
+				"south": {"uv": [3, 14, 13, 15], "texture": "#0"},
+				"west": {"uv": [0, 1, 2, 2], "texture": "#missing"},
+				"up": {"uv": [3, 13, 13, 15], "texture": "#0"},
+				"down": {"uv": [3, 12, 13, 14], "texture": "#0"}
+			}
+		}
+	]
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "farmlifegourmet:block/mug"},
+    "facing=east": {"model": "farmlifegourmet:block/mug", "y": 90},
+    "facing=south": {"model": "farmlifegourmet:block/mug", "y": 180},
+    "facing=west": {"model": "farmlifegourmet:block/mug", "y": 270}
+  }
+}

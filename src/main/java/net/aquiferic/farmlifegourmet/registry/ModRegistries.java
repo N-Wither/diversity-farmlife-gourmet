@@ -14,6 +14,7 @@ public final class ModRegistries {
     private ModRegistries() {}
 
     public static void register(IEventBus bus) {
+        ModBlocks.register(bus);
         ModItems.init();
         ModFluids.register(bus);
         ModRecipes.init();

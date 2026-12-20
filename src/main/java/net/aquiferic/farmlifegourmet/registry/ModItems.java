@@ -8,6 +8,7 @@ import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.component.Consumables;
 import net.minecraft.world.item.consume_effects.ApplyStatusEffectsConsumeEffect;
@@ -18,16 +19,42 @@ public final class ModItems {
         return ModRegistries.CONTENT.items().create(path);
     }
     public static final DeferredItem<Item> UNFIRED_MUG = create("unfired_mug").displayName("Unfired Mug").register();
-    public static final DeferredItem<Item> MUG = create("mug").displayName("Mug").register();
+    public static final DeferredItem<Item> UNFIRED_PLATE = create("unfired_plate").displayName("Unfired Plate").register();
+    public static final DeferredItem<Item> MUG = ModRegistries.CONTENT.items().<Item>create("mug", properties -> new BlockItem(ModBlocks.MUG.get(), properties)).displayName("Mug").register();
     public static final DeferredItem<Item> PLANT_OIL = create("plant_oil")
         .displayName("Plant Oil")
         .register();
     public static final DeferredItem<Item> ANIMAL_FAT = create("animal_fat")
         .displayName("Animal Fat")
         .register();
+    public static final DeferredItem<Item> RAW_NOODLE = create("raw_noodle")
+        .displayName("Raw Noodle").displayName("zh_cn", "生面条").register();
+    public static final DeferredItem<Item> SPAGHETTI = create("spaghetti")
+        .tag("c:pasta")
+        .displayName("Spaghetti").displayName("zh_cn", "意大利面").register();
     public static final DeferredItem<Item> FLOUR = create("flour")
         .displayName("Flour")
-        .tag("c:flours", "c:flour")
+        .tag("c:flours/wheat", "c:flour")
+        .register();
+    public static final DeferredItem<Item> CORN_FLOUR = create("corn_flour")
+        .displayName("Corn Flour")
+        .tag("c:flours/corn")
+        .register();
+    public static final DeferredItem<Item> RICE_FLOUR = create("rice_flour")
+        .displayName("Rice Flour")
+        .tag("c:flours/rice")
+        .register();
+    public static final DeferredItem<Item> DOUGH = create("dough")
+        .displayName("Dough")
+        .tag("c:doughs/wheat", "c:foods/dough", "c:dough")
+        .register();
+    public static final DeferredItem<Item> CORN_DOUGH = create("corn_dough")
+        .displayName("Corn Dough")
+        .tag("c:doughs/corn")
+        .register();
+    public static final DeferredItem<Item> RICE_DOUGH = create("rice_dough")
+        .displayName("Rice Dough")
+        .tag("c:doughs/rice")
         .register();
     public static final DeferredItem<Item> MINCED_BEEF = create("minced_beef")
         .properties(p -> p.food(QS.fp(2, 0.3)))
@@ -74,7 +101,14 @@ public final class ModItems {
         .tag("c:foods/hamburger")
         .properties(p -> p.food(QS.fp(12, 0.7)))
         .register();
-    public static final DeferredItem<Item> GREEN_TEA = create("green_tea")
+    public static final DeferredItem<BlockItem> SPAGHETTI_BOLOGNESE =
+        ModRegistries.CONTENT.items().create("spaghetti_bolognese",
+            p -> new BlockItem(ModBlocks.SPAGHETTI_BOLOGNESE.get(), p))
+        .displayName("Spaghetti Bolognese")
+        .properties(p -> p.food(QS.fp(10, 0.7)).usingConvertsTo(ModBlocks.PLATE_ITEM.get()))
+        .register();
+    public static final DeferredItem<BlockItem> GREEN_TEA = ModRegistries.CONTENT.items().create("green_tea",
+        p -> new BlockItem(ModBlocks.GREEN_TEA.get(), p))
         .displayName("Green Tea")
         .tag("c:drinks/tea")
         .properties(p -> p.component(DataComponents.CONSUMABLE, Consumables.defaultDrink()
@@ -82,7 +116,9 @@ public final class ModItems {
             .build())
             .usingConvertsTo(ModItems.MUG.get()))
         .register();
-    public static final DeferredItem<Item> HOT_CHOCOLATE = create("hot_chocolate")
+    public static final DeferredItem<BlockItem> HOT_CHOCOLATE =
+        ModRegistries.CONTENT.items().create("hot_chocolate",
+            p -> new BlockItem(ModBlocks.HOT_CHOCOLATE.get(), p))
         .displayName("Hot Chocolate")
         .tag("c:drinks/hot_chocolate")
         .properties(properties -> properties
